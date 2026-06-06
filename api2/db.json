@@ -1,0 +1,54 @@
+{
+  "mens": [
+    {
+      "id": "1",
+      "title": "mens tshirt"
+    },
+    {
+      "id": "Dlh5figBpRM"
+    },
+    {
+      "id": "WF4W74me3yU",
+      "title": "small shooes",
+      "color": " red"
+    },
+    {
+      "id": "UGhFSg9cmHY"
+    },
+    {
+      "id": "vJYh5KHcE5g"
+    },
+    {
+      "id": "ciYWbxn5Oio"
+    },
+    {
+      "id": "Ztit9PWjzAU"
+    },
+    {
+      "id": "cbqV-BFXvTk"
+    },
+    {
+      "id": "QNWkWI-kzc8"
+    }
+  ],
+  "womens": [
+    {
+      "id": "1",
+      "title": "  kurta"
+    },
+    {
+      "id": "DXuYECbp2nk"
+    },
+    {
+      "title": "pent",
+      "id": "ZW2QZtnApso"
+    },
+    {
+      "id": "lc1YqaXlC-w"
+    },
+    {
+      "id": "7ynJkd6zFuA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
